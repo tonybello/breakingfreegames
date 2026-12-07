@@ -1,0 +1,26 @@
+{
+  "name": "breaking-free-games",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Breaking Free World — The Great Escape. An independent educational game platform with a simulated economy.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,web -c cyan,magenta \"npm run dev -w @bfg/api\" \"npm run dev -w @bfg/web\"",
+    "build": "npm run build -w @bfg/api && npm run build -w @bfg/web",
+    "test": "npm run test -w @bfg/shared && npm run test -w @bfg/game-engine && npm run test -w @bfg/api && npm run test -w @bfg/web",
+    "typecheck": "npm run typecheck -w @bfg/shared && npm run typecheck -w @bfg/game-engine && npm run typecheck -w @bfg/firebase-config && npm run typecheck -w @bfg/api && npm run typecheck -w @bfg/web",
+    "emulators": "firebase emulators:start --only auth,firestore,storage --project breaking-free-games-dev"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "firebase-tools": "^14.11.0",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}

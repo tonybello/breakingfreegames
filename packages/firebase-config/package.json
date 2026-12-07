@@ -1,0 +1,19 @@
+{
+  "name": "@bfg/firebase-config",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    "./client": "./src/client.ts",
+    "./admin": "./src/admin.ts",
+    "./paths": "./src/paths.ts"
+  },
+  "dependencies": {
+    "@bfg/shared": "*",
+    "firebase": "^11.2.0",
+    "firebase-admin": "^13.0.2"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "strict": true,
+    "baseUrl": ".",
+    "paths": {
+      "@bfg/shared": ["../../packages/shared/src/index.ts"],
+      "@bfg/game-engine": ["../../packages/game-engine/src/index.ts"],
+      "@bfg/firebase-config/client": ["../../packages/firebase-config/src/client.ts"]
+    }
+  },
+  "include": ["src"]
+}
